@@ -15,6 +15,14 @@
 
 ---
 
+## 界面实拍预览
+
+| Web U-Boot 救援首页（`192.168.1.1`） | 关于与支持机型清单 |
+|---|---|
+| ![Web U-Boot 首页](docs/screenshots/01-home.png) | ![Web U-Boot 关于](docs/screenshots/02-about.png) |
+
+---
+
 ## 二、支持设备与对应 `.fip` 文件
 
 | 设备型号 | `.fip` 文件名 | 验证状态 |
