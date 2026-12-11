@@ -5,6 +5,10 @@
 
 ---
 
+> **褰撳墠鐗堟湰锛歏1.1锛?026-12-11锛?*
+>
+> **V1.1 閲嶇偣**锛氣憼 XG-PON 鍋跺彂鏂綉鑷剤鐪嬮棬鐙?鈶?PPPoE MTU 淇 1484鈫?492 鈶?Telegram 瀹樻柟 DC 娈佃ˉ鍏ㄤ笌闀胯繛鎺ヤ繚鎶?鈶?procd 鏃犻檺閲嶅惎淇锛堣礋杞?2.45鈫?.7锛夆懁 PPE 纭欢鍔犻€熶笌杞彂瑙勫垯椤哄簭淇 鈶?澶囦唤鍖呬笅杞戒細璇濋壌鏉?鈶?鍏ㄦ柊鎺у埗鍙伴椤?+ 绉诲姩绔?娣辫壊妯″紡閫傞厤 鈶?鍐呯疆鍥轰欢鍦ㄧ嚎鏇存柊锛圧elease 鈫?涓嬭浇 鈫?楠岀 鈫?鍒峰啓锛夆懆 ttyd Web 缁堢淇銆?>
+> **鍗囩骇寤鸿**锛氭墍鏈?V1.0 鐢ㄦ埛寤鸿鍗囩骇锛堜笁涓柇缃?寮傚父绫婚棶棰樺凡淇級銆?
 ## 一、官方三件套仓库（国际 GitHub + 国内 Gitee 直连）
 
 | 组件 | 说明 | GitHub | Gitee 国内源 |
@@ -27,17 +31,17 @@
 
 | 设备型号 | `.fip` 文件名 | 验证状态 |
 |---|---|---|
-| **Nokia XG-040G-MD (UBI)** | `PonForge-V1.0-bl31-uboot.fip` | ✅ **实机完整验证** |
-| **Nokia XG-040G-TF (UBI)** | `PonForge-V1.0-nokia-xg-040g-tf-uboot.fip` | 同平台编译（未实机） |
-| **FiberHome 烽火 HG5382A** | `PonForge-V1.0-fiberhome-hg5382a-uboot.fip` | 同平台编译（未实机） |
-| **FiberHome 烽火 HG5585F (CT 电信)** | `PonForge-V1.0-fiberhome-hg5585f-ct-uboot.fip` | 同平台编译（未实机） |
-| **FiberHome 烽火 HG5585F (CU 联通)** | `PonForge-V1.0-fiberhome-hg5585f-cu-uboot.fip` | 同平台编译（未实机） |
-| **Gemtek 智易 XG2010G** | `PonForge-V1.0-gemtek-xg2010g-uboot.fip` | 同平台编译（未实机） |
-| **Gemtek 智易 XR1710G** | `PonForge-V1.0-gemtek-xr1710g-uboot.fip` | 同平台编译（未实机） |
-| **H3C 华三 HM2004-DU** | `PonForge-V1.0-h3c-hm2004-du-uboot.fip` | 同平台编译（未实机） |
-| **Unionman 九联 UNG00A** | `PonForge-V1.0-unionman-ung00a-uboot.fip` | 同平台编译（未实机） |
-| **ZNXT 兆能 ZN504XG-D** | `PonForge-V1.0-znxt-zn504xg-d-uboot.fip` | 同平台编译（未实机） |
-| **ZNXT 兆能 ZN515XG-D** | `PonForge-V1.0-znxt-zn515xg-d-uboot.fip` | 同平台编译（未实机） |
+| **Nokia XG-040G-MD (UBI)** | `PonForge-V1.1-bl31-uboot.fip` | ✅ **实机完整验证** |
+| **Nokia XG-040G-TF (UBI)** | `PonForge-V1.1-nokia-xg-040g-tf-uboot.fip` | 同平台编译（未实机） |
+| **FiberHome 烽火 HG5382A** | `PonForge-V1.1-fiberhome-hg5382a-uboot.fip` | 同平台编译（未实机） |
+| **FiberHome 烽火 HG5585F (CT 电信)** | `PonForge-V1.1-fiberhome-hg5585f-ct-uboot.fip` | 同平台编译（未实机） |
+| **FiberHome 烽火 HG5585F (CU 联通)** | `PonForge-V1.1-fiberhome-hg5585f-cu-uboot.fip` | 同平台编译（未实机） |
+| **Gemtek 智易 XG2010G** | `PonForge-V1.1-gemtek-xg2010g-uboot.fip` | 同平台编译（未实机） |
+| **Gemtek 智易 XR1710G** | `PonForge-V1.1-gemtek-xr1710g-uboot.fip` | 同平台编译（未实机） |
+| **H3C 华三 HM2004-DU** | `PonForge-V1.1-h3c-hm2004-du-uboot.fip` | 同平台编译（未实机） |
+| **Unionman 九联 UNG00A** | `PonForge-V1.1-unionman-ung00a-uboot.fip` | 同平台编译（未实机） |
+| **ZNXT 兆能 ZN504XG-D** | `PonForge-V1.1-znxt-zn504xg-d-uboot.fip` | 同平台编译（未实机） |
+| **ZNXT 兆能 ZN515XG-D** | `PonForge-V1.1-znxt-zn515xg-d-uboot.fip` | 同平台编译（未实机） |
 
 ---
 
