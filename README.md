@@ -6,6 +6,8 @@
 
 ---
 
+> **PonForge Boot 当前版本：V1.1**（U-Boot 未随 V1.2 变更；V1.2 是系统镜像更新，与本 Boot 配套使用）。
+
 
 ## 一、官方三件套仓库（国际 GitHub + 国内 Gitee 直连）
 
