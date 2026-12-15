@@ -14,6 +14,18 @@
 > 日常升级系统请只用 **sysupgrade `.itb`**；写 `.fip` 属高风险操作（救砖/超频场景才需要）。
 
 
+## 三件套版本矩阵（当前）
+
+| 组件 | 版本 | 说明 |
+|---|---|---|
+| PonForge OS | **V1.3** | 系统镜像（`.itb`），日常升级只用它 |
+| PonForge Boot | **V1.3** | 本仓库；11 机型 fip，Nokia 为 `PonForge-V1.3-bl31-uboot.fip` |
+| PonForge Flash | **V1.3** | Windows 刷机工具（`PonForge-Flash-V1.3.exe`） |
+
+OS 与 Boot 是独立升级部件；Boot 升级风险较高（写坏需编程器/串口），日常请只刷 OS。
+
+---
+
 ## 一、官方三件套仓库（国际 GitHub + 国内 Gitee 直连）
 
 | 组件 | 说明 | GitHub | Gitee 国内源 |
