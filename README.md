@@ -1,12 +1,10 @@
+> **PonForge Boot 褰撳墠鐗堟湰锛歏1.1**锛圲-Boot 鏈殢 V1.2 鍙樻洿锛沄1.2 涓虹郴缁熼暅鍍忔洿鏂帮紝涓庢湰 Boot 閰嶅浣跨敤銆傦級
 # PonForge Boot · Web U-Boot 救援与超频引导
 
 > 本仓库 **仅发布编译成品二进制与签名校验文件（`.fip` / `.sig` / `SHA256SUMS`），不含源码**。  
 > 适用平台：**Airoha AN7581 系列 XG-PON 光猫 / 网关**（**Nokia XG-040G-MD 已实机全流程验证**；其余机型基于板级设备树与同平台配置编译）。
 
 ---
-
-> **PonForge Boot 当前版本：V1.1**（U-Boot 未随 V1.3 变更；V1.3 是系统镜像更新，与本 Boot 配套使用）。
-
 
 > **PonForge Boot 当前版本：V1.1**（U-Boot 未随 V1.2 变更；V1.2 是系统镜像更新，与本 Boot 配套使用）。
 
