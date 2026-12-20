@@ -5,12 +5,11 @@
 
 ---
 
-> **PonForge Boot 当前版本：V1.9**（2026-12-19）
+> **PonForge Boot 当前版本：V1.9.1**（2026-12-21 · 紧急热修）
 >
-> 与 OS V1.9 同版本线重编；Web 页面沿用双主题 + SVG 品牌标 + `oc_buf` 溢出修复 + 页面 ≤60 KiB，页面版本注入为 V1.9，QQ 群更新为 `278338957`。
-> **U-Boot 逻辑与 BL31 未变**（BL31 与旧版逐字节一致），仅重建 U-Boot 段。
+> 仅页面文案更新：**加强「重建 UBI」警告 + 醒目警告**——重建 UBI 会连 U-Boot 所在的 `fip` 卷、`ri/bosa` 一起清掉；必须同时写入 BL2 + FIP + 固件三样再重启，否则只剩电源灯。U-Boot 逻辑与 BL31 未变（BL31 与 V1.9 逐字节一致），页面版本注入为 V1.9.1。
 >
-> 日常升级系统请只用 **sysupgrade `.itb`**；写 `.fip` 属高风险操作（救砖/超频场景才需要）。
+> ⚠️ 注意：**U-Boot 的 FIP 就在 UBI 的 `fip` 卷里**——「清空/格式化/重建 UBI」会把它一起擦掉（V1.9 文档曾写错成"不会伤到"，已更正）。系统只是进不去时请用「日常刷机」，不要点「重建 UBI」。
 ---
 
 ## 一、官方三件套仓库（国际 GitHub + 国内 Gitee 直连）
@@ -19,7 +18,7 @@
 |---|---|---|---|
 | **PonForge OS** | 主系统 OpenWrt 固件（`.itb` + 签名） | <https://github.com/keunlo/ponforge-os/releases> | <https://gitee.com/th-one/ponforge-os/releases> |
 | **PonForge Boot** | 独立 Web U-Boot 救砖引导（`.fip`） | <https://github.com/keunlo/ponforge-boot/releases> | <https://gitee.com/th-one/ponforge-boot/releases> |
-| **PonForge Flash** | Windows 一键三态刷机与运维台（`.exe`） | <https://github.com/keunlo/ponforge-flash/releases> | <https://gitee.com/th-one/ponforge-flash/releases> |
+| **PonForge Flash** | Windows 刷机 / TTL 串口救砖与运维台（`.exe`） | <https://github.com/keunlo/ponforge-flash/releases> | <https://gitee.com/th-one/ponforge-flash/releases> |
 
 ---
 
@@ -35,17 +34,17 @@
 
 | 设备型号 | `.fip` 文件名 | 验证状态 |
 |---|---|---|
-| **Nokia XG-040G-MD (UBI)** | `PonForge-V1.2-bl31-uboot.fip` | ✅ **实机完整验证** |
-| **Nokia XG-040G-TF (UBI)** | `PonForge-V1.2-nokia-xg-040g-tf-uboot.fip` | 同平台编译（未实机） |
-| **FiberHome 烽火 HG5382A** | `PonForge-V1.2-fiberhome-hg5382a-uboot.fip` | 同平台编译（未实机） |
-| **FiberHome 烽火 HG5585F (CT 电信)** | `PonForge-V1.2-fiberhome-hg5585f-ct-uboot.fip` | 同平台编译（未实机） |
-| **FiberHome 烽火 HG5585F (CU 联通)** | `PonForge-V1.2-fiberhome-hg5585f-cu-uboot.fip` | 同平台编译（未实机） |
-| **Gemtek 智易 XG2010G** | `PonForge-V1.2-gemtek-xg2010g-uboot.fip` | 同平台编译（未实机） |
-| **Gemtek 智易 XR1710G** | `PonForge-V1.2-gemtek-xr1710g-uboot.fip` | 同平台编译（未实机） |
-| **H3C 华三 HM2004-DU** | `PonForge-V1.2-h3c-hm2004-du-uboot.fip` | 同平台编译（未实机） |
-| **Unionman 九联 UNG00A** | `PonForge-V1.2-unionman-ung00a-uboot.fip` | 同平台编译（未实机） |
-| **ZNXT 兆能 ZN504XG-D** | `PonForge-V1.2-znxt-zn504xg-d-uboot.fip` | 同平台编译（未实机） |
-| **ZNXT 兆能 ZN515XG-D** | `PonForge-V1.2-znxt-zn515xg-d-uboot.fip` | 同平台编译（未实机） |
+| **Nokia XG-040G-MD (UBI)** | `PonForge-V1.9.1-bl31-uboot.fip` | ✅ **实机完整验证** |
+| **Nokia XG-040G-TF (UBI)** | `PonForge-V1.9.1-nokia-xg-040g-tf-uboot.fip` | 同平台编译（未实机） |
+| **FiberHome 烽火 HG5382A** | `PonForge-V1.9.1-fiberhome-hg5382a-uboot.fip` | 同平台编译（未实机） |
+| **FiberHome 烽火 HG5585F (CT 电信)** | `PonForge-V1.9.1-fiberhome-hg5585f-ct-uboot.fip` | 同平台编译（未实机） |
+| **FiberHome 烽火 HG5585F (CU 联通)** | `PonForge-V1.9.1-fiberhome-hg5585f-cu-uboot.fip` | 同平台编译（未实机） |
+| **Gemtek 智易 XG2010G** | `PonForge-V1.9.1-gemtek-xg2010g-uboot.fip` | 同平台编译（未实机） |
+| **Gemtek 智易 XR1710G** | `PonForge-V1.9.1-gemtek-xr1710g-uboot.fip` | 同平台编译（未实机） |
+| **H3C 华三 HM2004-DU** | `PonForge-V1.9.1-h3c-hm2004-du-uboot.fip` | 同平台编译（未实机） |
+| **Unionman 九联 UNG00A** | `PonForge-V1.9.1-unionman-ung00a-uboot.fip` | 同平台编译（未实机） |
+| **ZNXT 兆能 ZN504XG-D** | `PonForge-V1.9.1-znxt-zn504xg-d-uboot.fip` | 同平台编译（未实机） |
+| **ZNXT 兆能 ZN515XG-D** | `PonForge-V1.9.1-znxt-zn515xg-d-uboot.fip` | 同平台编译（未实机） |
 
 ---
 
